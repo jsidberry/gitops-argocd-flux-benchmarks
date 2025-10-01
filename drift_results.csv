@@ -1,0 +1,11 @@
+time,run,app,namespace,elapsed-time
+1758239024116,1,flux,flux-demo,6737
+1758239031115,2,flux,flux-demo,180106
+1758239211492,3,flux,flux-demo,180106
+1758239391826,4,flux,flux-demo,179225
+1758239571338,5,flux,flux-demo,180138
+1758239751737,1,argocd,argocd-demo,2332
+1758239754342,2,argocd,argocd-demo,1176
+1758239755775,3,argocd,argocd-demo,2180
+1758239758256,4,argocd,argocd-demo,5707
+1758239764240,5,argocd,argocd-demo,17940
